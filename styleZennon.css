@@ -1,0 +1,72 @@
+body {
+    color: white;
+    background: #000000; /* Fundo Preto Profundo */
+    margin: 0px;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px #39FF14; /* Verde Neon */
+    padding: 20px;
+    font-size: 32px;
+    color: #39FF14;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.chamada {
+    background: linear-gradient(135deg, #003300, #39FF14); /* Gradiente de verde muito escuro para verde neon */
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 40px;
+    color: #f0fff0; /* Branco muito claro */
+}
+
+p {
+    font-size: 20px;
+    color: #c4ffc4;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria h2 {
+    color: #39FF14; /* Verde Neon */
+    margin-bottom: 15px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria-videos img {
+    opacity: 0.6;
+    height: 200px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid #39FF14; /* Verde Neon */
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #39FF14; /* Verde Neon */
+}
